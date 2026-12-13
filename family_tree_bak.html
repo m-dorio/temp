@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HERBACIO – BALBINA AQUILISCA</title>
+<style>
+    * {
+        box-sizing: border-box
+    }
+
+    body {
+        margin: 0;
+        background: #e2e6df;
+        font: 15px Arial;
+        color: #244b38
+    }
+
+    header {
+        position: sticky;
+        top: 0;
+        background: white;
+        padding: 12px 20px;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+        z-index: 2;
+        box-shadow: 0 2px 8px #0002
+    }
+
+    button {
+        padding: 9px 14px;
+        border: 1px solid #56735b;
+        border-radius: 6px;
+        background: white;
+        color: #244b38;
+        cursor: pointer
+    }
+
+    main {
+        overflow: auto;
+        padding: 20px
+    }
+
+    #poster {
+        width: 100%;
+        min-width: 600px;
+        margin: auto;
+        box-shadow: 0 4px 20px #0002
+    }
+
+    svg {
+        display: block;
+        width: 100%;
+        height: auto
+    }
+
+    @page {
+        size: 120in 72in;
+        margin: 0
+    }
+
+    @media print {
+        header {
+            display: none
+        }
+
+        body,
+        main {
+            margin: 0;
+            padding: 0;
+            background: white;
+            overflow: visible
+        }
+
+        #poster {
+            width: 120in !important;
+            min-width: 0;
+            box-shadow: none;
+            margin: 0
+        }
+
+        svg {
+            width: 120in;
+            height: 72in
+        }
+
+        * {
+            print-color-adjust: exact;
+            -webkit-print-color-adjust: exact
+        }
+    }
+</style>
+<header><strong>Compact traditional family tree · 10 × 6 ft</strong><button onclick="zoom(-.25)">−</button><button
+        onclick="zoom(.25)">+</button><button onclick="fit()">Fit</button><button onclick="window.print()">Print /
+        PDF</button><button onclick="saveSVG()">Export SVG</button><span id="level">100%</span></header>
+<main>
+    <div id="poster"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6000 3600" role="img"
+            aria-label="Compact family tree">
+            <rect x="0" y="0" width="6000" height="3600" rx="0" fill="#faf7ed" />
+            <rect x="65" y="65" width="5870" height="3470" rx="20" fill="none" stroke="#b69a60" stroke-width="4" /><text
+                x="3000" y="155" font-family="Arial" font-size="70" fill="#253b31" font-weight="700"
+                text-anchor="middle">HERBACIO – BALBINA</text><text x="3000" y="315" font-family="Arial" font-size="125" fill="#253b31"
+                font-weight="800" text-anchor="middle">AQUILISCA</text>
+                <text x="3000" y="215" font-family="Arial"
+                font-size="38" fill="#253b31" font-weight="400" text-anchor="middle">2ND GRAND FAMILY REUNION • DECEMBER
+                27, 2026</text>
+            <rect x="2350" y="355" width="1300" height="110" rx="12" fill="#244b38" /><text x="3000" y="430"
+                font-family="Arial" font-size="65" fill="white" font-weight="700" text-anchor="middle">Paterno &amp;
+                Presilda Clan</text>
+            <path d="M883.5652173913044 525 H5418.782608695652" fill="none" stroke="#56735b" stroke-width="5" />
+            <path d="M3000 465 V525 H95 V2025 H883.5652173913044" fill="none" stroke="#56735b" stroke-width="5" />
+            <path d="M883.5652173913044 525 V570" fill="none" stroke="#315b45" stroke-width="5" />
+            <rect x="159" y="570" width="1449.1304347826087" height="100" rx="12" fill="#315b45" /><text
+                x="883.5652173913044" y="606" font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700"
+                text-anchor="middle">CLAN 01 • FIRST GENERATION</text><text x="883.5652173913044" y="647"
+                font-family="Arial" font-size="43" fill="white" font-weight="700" text-anchor="middle">Romerico &amp;
+                Sonita</text>
+            <rect x="162" y="690" width="1443.1304347826087" height="48" rx="12" fill="#e8ecdf" /><text
+                x="883.5652173913044" y="724" font-family="Arial" font-size="31" fill="#315b45" font-weight="700"
+                text-anchor="middle">SECOND GENERATION</text>
+            <path d="M168 738 V1001" fill="none" stroke="#315b45" stroke-width="5" />
+            <path d="M168.0 756 H180.0" fill="none" stroke="#315b45" stroke-width="5" /><text x="185.0" y="768"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Joel &amp;
+                Consuelo</text>
+            <path d="M168.0 805 H180.0" fill="none" stroke="#315b45" stroke-width="5" /><text x="185.0" y="817"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Jobert &amp;
+                Amparo</text>
+            <path d="M168.0 854 H180.0" fill="none" stroke="#315b45" stroke-width="5" /><text x="185.0" y="866"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">John &amp;
+                Grace</text>
+            <path d="M168.0 903 H180.0" fill="none" stroke="#315b45" stroke-width="5" /><text x="185.0" y="915"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">George &amp;
+                Bernadith</text>
+            <path d="M168.0 952 H180.0" fill="none" stroke="#315b45" stroke-width="5" /><text x="185.0" y="964"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Juvy &amp;
+                Francisco</text>
+            <path d="M168.0 1001 H180.0" fill="none" stroke="#315b45" stroke-width="5" /><text x="185.0" y="1013"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Jonathan &amp;
+                Dahlia</text>
+            <path d="M886.5652173913044 738 V952" fill="none" stroke="#315b45" stroke-width="5" />
+            <path d="M886.5652173913044 756 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5" /><text
+                x="903.5652173913044" y="768" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jomarie &amp; Sharon</text>
+            <path d="M886.5652173913044 805 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5" /><text
+                x="903.5652173913044" y="817" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Joren</text>
+            <path d="M886.5652173913044 854 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5" /><text
+                x="903.5652173913044" y="866" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jonaly</text>
+            <path d="M886.5652173913044 903 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5" /><text
+                x="903.5652173913044" y="915" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jemon</text>
+            <path d="M886.5652173913044 952 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5" /><text
+                x="903.5652173913044" y="964" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jean</text>
+            <rect x="162" y="1074" width="1443.1304347826087" height="48" rx="12" fill="#e8ecdf" /><text
+                x="883.5652173913044" y="1108" font-family="Arial" font-size="31" fill="#315b45" font-weight="700"
+                text-anchor="middle">THIRD GENERATION</text>
+            <path d="M168 1122 V1875" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" />
+            <path d="M168.0 1140 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1152" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Cyril &amp; Sheila</text>
+            <path d="M168.0 1189 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1201" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Cywend</text>
+            <path d="M168.0 1238 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1250" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Cyrin</text>
+            <path d="M168.0 1287 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1299" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Liana Rose</text>
+            <path d="M168.0 1336 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1348" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Verily</text>
+            <path d="M168.0 1385 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1397" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jaira</text>
+            <path d="M168.0 1434 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1446" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Princess</text>
+            <path d="M168.0 1483 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1495" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Joshua</text>
+            <path d="M168.0 1532 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1544" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Simon</text>
+            <path d="M168.0 1581 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1593" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jazer Jhon</text>
+            <path d="M168.0 1630 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1642" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Ahira Grace</text>
+            <path d="M168.0 1679 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1691" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Angel Queen</text>
+            <path d="M168.0 1728 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1740" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Michael</text>
+            <path d="M168.0 1777 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1789" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Quency Jones</text>
+            <path d="M168.0 1826 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1838" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jobert Jr.</text>
+            <path d="M168.0 1875 H180.0" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="1887" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Christine</text>
+            <path d="M886.5652173913044 1122 V1777" fill="none" stroke="#315b45" stroke-width="5" stroke-dasharray="12 9" />
+            <path d="M886.5652173913044 1140 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1152" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jhevy</text>
+            <path d="M886.5652173913044 1189 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1201" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jhesle</text>
+            <path d="M886.5652173913044 1238 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1250" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jamby</text>
+            <path d="M886.5652173913044 1287 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1299" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Shera Kristel</text>
+            <path d="M886.5652173913044 1336 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1348" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jhasiel</text>
+            <path d="M886.5652173913044 1385 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1397" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jhamie</text>
+            <path d="M886.5652173913044 1434 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1446" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jolaica</text>
+            <path d="M886.5652173913044 1483 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1495" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Florence</text>
+            <path d="M886.5652173913044 1532 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1544" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Ivy</text>
+            <path d="M886.5652173913044 1581 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1593" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Francisco Jr.</text>
+            <path d="M886.5652173913044 1630 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1642" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Yvone</text>
+                
+            <path d="M886.5652173913044 1679 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1691" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jolina &amp; Ramon</text>
+            <path d="M886.5652173913044 1728 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1740" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Crissel Shane</text>
+            <path d="M886.5652173913044 1777 H898.5652173913044" fill="none" stroke="#315b45" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="903.5652173913044" y="1789" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Cyrah Jane</text>
+            <path d="M2063.217391304348 525 V570" fill="none" stroke="#40654c" stroke-width="5" />
+            <rect x="1626.1304347826087" y="570" width="874.1739130434783" height="100" rx="12" fill="#40654c" /><text
+                x="2063.217391304348" y="606" font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700"
+                text-anchor="middle">CLAN 02 • FIRST GENERATION</text><text x="2063.217391304348" y="647"
+                font-family="Arial" font-size="43" fill="white" font-weight="700" text-anchor="middle">Wenceslao &amp;
+                Nenita</text>
+            <rect x="1629.1304347826087" y="690" width="868.1739130434783" height="48" rx="12" fill="#e8ecdf" /><text
+                x="2063.217391304348" y="724" font-family="Arial" font-size="31" fill="#40654c" font-weight="700"
+                text-anchor="middle">SECOND GENERATION</text>
+            <path d="M1635.1304347826087 738 V1049" fill="none" stroke="#40654c" stroke-width="5" />
+            <path d="M1635.1304347826087 756 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5" /><text
+                x="1652.1304347826087" y="768" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Wilfredo &amp; Maxima</text>
+            <path d="M1635.1304347826087 805 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5" /><text
+                x="1652.1304347826087" y="817" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Romel &amp; Mary Jean</text>
+            <path d="M1635.1304347826087 854 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5" /><text
+                x="1652.1304347826087" y="866" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Victor &amp; Raquel</text>
+            <path d="M1635.1304347826087 903 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5" /><text
+                x="1652.1304347826087" y="915" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Nilo &amp; Girly</text>
+            <path d="M1635.1304347826087 952 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5" /><text
+                x="1652.1304347826087" y="964" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Grace &amp; Manny</text>
+            <path d="M1635.1304347826087 1001 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5" /><text
+                x="1652.1304347826087" y="1013" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Wenceslao Jr. &amp; Dina</text>
+            <path d="M1635.1304347826087 1050 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5" /><text
+                x="1652.1304347826087" y="1062" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Quenelyn</text>
+            <rect x="1629.1304347826087" y="1123" width="868.1739130434783" height="48" rx="12" fill="#e8ecdf" /><text
+                x="2063.217391304348" y="1157" font-family="Arial" font-size="31" fill="#40654c" font-weight="700"
+                text-anchor="middle">THIRD GENERATION</text>
+            <path d="M1635.1304347826087 1171 V1727" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" />
+            <path d="M1635.1304347826087 1189 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1201" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Princess Mae</text>
+            <path d="M1635.1304347826087 1238 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1250" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jeanelle</text>
+            <path d="M1635.1304347826087 1287 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1299" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jomel</text>
+            <path d="M1635.1304347826087 1336 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1348" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jyrome</text>
+            <path d="M1635.1304347826087 1385 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1397" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Ken Olin</text>
+            <path d="M1635.1304347826087 1434 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1446" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Kzlyn</text>
+            <path d="M1635.1304347826087 1483 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1495" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jhon Mark</text>
+            <path d="M1635.1304347826087 1532 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1544" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Ailene</text>
+            <path d="M1635.1304347826087 1581 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1593" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Abegael Rose</text>
+            <path d="M1635.1304347826087 1630 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1642" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jeaniela</text>
+            <path d="M1635.1304347826087 1679 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1691" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Kevin</text>
+            <path d="M1635.1304347826087 1728 H1647.1304347826087" fill="none" stroke="#40654c" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="1652.1304347826087" y="1740" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Gian</text>
+            <path d="M2970.2608695652175 525 V570" fill="none" stroke="#4a6450" stroke-width="5" />
+            <rect x="2518.304347826087" y="570" width="903.9130434782609" height="100" rx="12" fill="#4a6450" /><text
+                x="2970.2608695652175" y="606" font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700"
+                text-anchor="middle">CLAN 03 • FIRST GENERATION</text><text x="2970.2608695652175" y="647"
+                font-family="Arial" font-size="43" fill="white" font-weight="700" text-anchor="middle">Reynaldo &amp;
+                Violeta</text>
+            <rect x="2521.304347826087" y="690" width="897.9130434782609" height="48" rx="12" fill="#e8ecdf" /><text
+                x="2970.2608695652175" y="724" font-family="Arial" font-size="31" fill="#4a6450" font-weight="700"
+                text-anchor="middle">SECOND GENERATION</text>
+            <path d="M2527.304347826087 738 V1000" fill="none" stroke="#4a6450" stroke-width="5" />
+            <path d="M2527.304347826087 756 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5" /><text
+                x="2544.304347826087" y="768" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Viorie</text>
+            <path d="M2527.304347826087 805 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5" /><text
+                x="2544.304347826087" y="817" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Joerie &amp; Kathrina</text>
+            <path d="M2527.304347826087 854 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5" /><text
+                x="2544.304347826087" y="866" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jerome &amp; Sally</text>
+            <path d="M2527.304347826087 903 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5" /><text
+                x="2544.304347826087" y="915" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Edward &amp; Geryn</text>
+            <path d="M2527.304347826087 952 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5" /><text
+                x="2544.304347826087" y="964" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Janice</text>
+            <path d="M2527.304347826087 1001 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5" /><text
+                x="2544.304347826087" y="1013" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Karen</text>
+            <rect x="2521.304347826087" y="1074" width="897.9130434782609" height="48" rx="12" fill="#e8ecdf" /><text
+                x="2970.2608695652175" y="1108" font-family="Arial" font-size="31" fill="#4a6450" font-weight="700"
+                text-anchor="middle">THIRD GENERATION</text>
+            <path d="M2527.304347826087 1122 V1776" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" />
+            <path d="M2527.304347826087 1140 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1152" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Judge Vio</text>
+            <path d="M2527.304347826087 1189 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1201" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Viorelyn &amp; Joseph</text>
+            <path d="M2527.304347826087 1238 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1250" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Reilyn Joie</text>
+            <path d="M2527.304347826087 1287 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1299" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jonah Marcus</text>
+            <path d="M2527.304347826087 1336 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1348" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jed Sabine</text>
+            <path d="M2527.304347826087 1385 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1397" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jezraj Syloh</text>
+            <path d="M2527.304347826087 1434 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1446" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Gabrielle</text>
+            <path d="M2527.304347826087 1483 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1495" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Danielle</text>
+            <path d="M2527.304347826087 1532 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1544" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Alexa</text>
+            <path d="M2527.304347826087 1581 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1593" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Janne Franae</text>
+            <path d="M2527.304347826087 1630 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1642" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Alecis Hezekiah</text>
+            <path d="M2527.304347826087 1679 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1691" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Eleisha Yosef</text>
+            <path d="M2527.304347826087 1728 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1740" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Ryle Schandelson</text>
+            <path d="M2527.304347826087 1777 H2539.304347826087" fill="none" stroke="#4a6450" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="2544.304347826087" y="1789" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Amara Isabel</text>
+            <path d="M3817.826086956522 525 V570" fill="none" stroke="#536b59" stroke-width="5" />
+            <rect x="3440.217391304348" y="570" width="755.2173913043479" height="100" rx="12" fill="#536b59" /><text
+                x="3817.826086956522" y="606" font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700"
+                text-anchor="middle">CLAN 04 • FIRST GENERATION</text><text x="3817.826086956522" y="647"
+                font-family="Arial" font-size="43" fill="white" font-weight="700" text-anchor="middle">Helna &amp;
+                Pepito Herradura</text>
+            <rect x="3443.217391304348" y="690" width="749.2173913043479" height="48" rx="12" fill="#e8ecdf" /><text
+                x="3817.826086956522" y="724" font-family="Arial" font-size="31" fill="#536b59" font-weight="700"
+                text-anchor="middle">SECOND GENERATION</text>
+            <path d="M3449.217391304348 738 V902" fill="none" stroke="#536b59" stroke-width="5" />
+            <path d="M3449.217391304348 756 H3461.217391304348" fill="none" stroke="#536b59" stroke-width="5" /><text
+                x="3466.217391304348" y="768" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Lovella</text>
+            <path d="M3449.217391304348 805 H3461.217391304348" fill="none" stroke="#536b59" stroke-width="5" /><text
+                x="3466.217391304348" y="817" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Errol</text>
+            <path d="M3449.217391304348 854 H3461.217391304348" fill="none" stroke="#536b59" stroke-width="5" /><text
+                x="3466.217391304348" y="866" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Ian Jade</text>
+            <path d="M3449.217391304348 903 H3461.217391304348" fill="none" stroke="#536b59" stroke-width="5" /><text
+                x="3466.217391304348" y="915" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Ann Cheres</text>
+            <rect x="3443.217391304348" y="976" width="749.2173913043479" height="48" rx="12" fill="#e8ecdf" /><text
+                x="3817.826086956522" y="1010" font-family="Arial" font-size="31" fill="#536b59" font-weight="700"
+                text-anchor="middle">THIRD GENERATION</text>
+            <path d="M3449.217391304348 1024 V1090" fill="none" stroke="#536b59" stroke-width="5"
+                stroke-dasharray="12 9" />
+            <path d="M3449.217391304348 1042 H3461.217391304348" fill="none" stroke="#536b59" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="3466.217391304348" y="1054" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Mary Audriele</text>
+            <path d="M3449.217391304348 1091 H3461.217391304348" fill="none" stroke="#536b59" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="3466.217391304348" y="1103" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Inez Carmelle</text>
+            <path d="M4596.0 525 V570" fill="none" stroke="#356358" stroke-width="5" />
+            <rect x="4213.434782608696" y="570" width="765.1304347826087" height="100" rx="12" fill="#356358" /><text
+                x="4596.0" y="606" font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700"
+                text-anchor="middle">CLAN 05 • FIRST GENERATION</text><text x="4596.0" y="647" font-family="Arial"
+                font-size="43" fill="white" font-weight="700" text-anchor="middle">Onofre &amp; Esperanza</text>
+            <rect x="4216.434782608696" y="690" width="759.1304347826087" height="48" rx="12" fill="#e8ecdf" /><text
+                x="4596.0" y="724" font-family="Arial" font-size="31" fill="#356358" font-weight="700"
+                text-anchor="middle">SECOND GENERATION</text>
+            <path d="M4222.434782608696 738 V853" fill="none" stroke="#356358" stroke-width="5" />
+            <path d="M4222.434782608696 756 H4234.434782608696" fill="none" stroke="#356358" stroke-width="5" /><text
+                x="4239.434782608696" y="768" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Ryan</text>
+            <path d="M4222.434782608696 805 H4234.434782608696" fill="none" stroke="#356358" stroke-width="5" /><text
+                x="4239.434782608696" y="817" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Rychill &amp; Frederick</text>
+            <path d="M4222.434782608696 854 H4234.434782608696" fill="none" stroke="#356358" stroke-width="5" /><text
+                x="4239.434782608696" y="866" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Rylen &amp; Mark Joven</text>
+            <rect x="4216.434782608696" y="927" width="759.1304347826087" height="48" rx="12" fill="#e8ecdf" /><text
+                x="4596.0" y="961" font-family="Arial" font-size="31" fill="#356358" font-weight="700"
+                text-anchor="middle">THIRD GENERATION</text>
+            <path d="M4222.434782608696 975 V1090" fill="none" stroke="#356358" stroke-width="5"
+                stroke-dasharray="12 9" />
+            <path d="M4222.434782608696 993 H4234.434782608696" fill="none" stroke="#356358" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="4239.434782608696" y="1005" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Mary Alessandra</text>
+            <path d="M4222.434782608696 1042 H4234.434782608696" fill="none" stroke="#356358" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="4239.434782608696" y="1054" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Yohan</text>
+            <path d="M4222.434782608696 1091 H4234.434782608696" fill="none" stroke="#356358" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="4239.434782608696" y="1103" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Mary Celestine</text>
+            <path d="M5418.782608695652 525 V570" fill="none" stroke="#416561" stroke-width="5" />
+            <rect x="4996.565217391304" y="570" width="844.4347826086957" height="100" rx="12" fill="#416561" /><text
+                x="5418.782608695652" y="606" font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700"
+                text-anchor="middle">CLAN 06 • FIRST GENERATION</text><text x="5418.782608695652" y="647"
+                font-family="Arial" font-size="43" fill="white" font-weight="700" text-anchor="middle">Jolie &amp;
+                Edna</text>
+            <rect x="4999.565217391304" y="690" width="838.4347826086957" height="48" rx="12" fill="#e8ecdf" /><text
+                x="5418.782608695652" y="724" font-family="Arial" font-size="31" fill="#416561" font-weight="700"
+                text-anchor="middle">SECOND GENERATION</text>
+            <path d="M5005.565217391304 738 V1049" fill="none" stroke="#416561" stroke-width="5" />
+            <path d="M5005.565217391304 756 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5" /><text
+                x="5022.565217391304" y="768" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Febie &amp; Niño</text>
+            <path d="M5005.565217391304 805 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5" /><text
+                x="5022.565217391304" y="817" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Joefry &amp; Leah</text>
+            <path d="M5005.565217391304 854 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5" /><text
+                x="5022.565217391304" y="866" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Julie &amp; Alma</text>
+            <path d="M5005.565217391304 903 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5" /><text
+                x="5022.565217391304" y="915" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Medy &amp; Bernie</text>
+            <path d="M5005.565217391304 952 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5" /><text
+                x="5022.565217391304" y="964" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Kathy &amp; Emmanuel</text>
+            <path d="M5005.565217391304 1001 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5" /><text
+                x="5022.565217391304" y="1013" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Christopher &amp; Pinky</text>
+            <path d="M5005.565217391304 1050 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5" /><text
+                x="5022.565217391304" y="1062" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Reyjohn</text>
+            <rect x="4999.565217391304" y="1123" width="838.4347826086957" height="48" rx="12" fill="#e8ecdf" /><text
+                x="5418.782608695652" y="1157" font-family="Arial" font-size="31" fill="#416561" font-weight="700"
+                text-anchor="middle">THIRD GENERATION</text>
+            <path d="M5005.565217391304 1171 V1874" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" />
+            <path d="M5005.565217391304 1189 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1201" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Matthew</text>
+            <path d="M5005.565217391304 1238 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1250" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Jeffry</text>
+            <path d="M5005.565217391304 1287 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1299" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Hannah</text>
+            <path d="M5005.565217391304 1336 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1348" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Ivy</text>
+            <path d="M5005.565217391304 1385 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1397" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Ivan</text>
+            <path d="M5005.565217391304 1434 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1446" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Irene</text>
+            <path d="M5005.565217391304 1483 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1495" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Joy</text>
+            <path d="M5005.565217391304 1532 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1544" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Mariane Yle</text>
+            <path d="M5005.565217391304 1581 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1593" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Paul Benedict</text>
+            <path d="M5005.565217391304 1630 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1642" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">BM</text>
+            <path d="M5005.565217391304 1679 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1691" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Maryjoy</text>
+            <path d="M5005.565217391304 1728 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1740" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Von Simon</text>
+            <path d="M5005.565217391304 1777 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1789" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Zoie Nathalie</text>
+            <path d="M5005.565217391304 1826 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1838" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Zane Kristoff</text>
+            <path d="M5005.565217391304 1875 H5017.565217391304" fill="none" stroke="#416561" stroke-width="5"
+                stroke-dasharray="12 9" /><text x="5022.565217391304" y="1887" font-family="Arial" font-size="43"
+                fill="#253b31" font-weight="400" text-anchor="start">Zachary</text>
+            <path d="M630.0 2025 H5370.0" fill="none" stroke="#56735b" stroke-width="5" />
+            <path d="M630.0 2025 V2070" fill="none" stroke="#506b79" stroke-width="5" />
+            <rect x="159" y="2070" width="942.0" height="100" rx="12" fill="#506b79" /><text x="630.0" y="2106"
+                font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700" text-anchor="middle">CLAN 07 • FIRST
+                GENERATION</text><text x="630.0" y="2147" font-family="Arial" font-size="43" fill="white"
+                font-weight="700" text-anchor="middle">Helen &amp; Mariano Lim</text>
+            <rect x="162" y="2190" width="936.0" height="48" rx="12" fill="#e8ecdf" /><text x="630.0" y="2224"
+                font-family="Arial" font-size="31" fill="#506b79" font-weight="700" text-anchor="middle">SECOND
+                GENERATION</text>
+            <path d="M168 2238 V2500" fill="none" stroke="#506b79" stroke-width="5" />
+            <path d="M168.0 2256 H180.0" fill="none" stroke="#506b79" stroke-width="5" /><text x="185.0" y="2268"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Jerry</text>
+            <path d="M168.0 2305 H180.0" fill="none" stroke="#506b79" stroke-width="5" /><text x="185.0" y="2317"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Joerly &amp;
+                Jonnalyn</text>
+            <path d="M168.0 2354 H180.0" fill="none" stroke="#506b79" stroke-width="5" /><text x="185.0" y="2366"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Jademark &amp;
+                Rowena</text>
+            <path d="M168.0 2403 H180.0" fill="none" stroke="#506b79" stroke-width="5" /><text x="185.0" y="2415"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Marialyn &amp;
+                Justine</text>
+            <path d="M168.0 2452 H180.0" fill="none" stroke="#506b79" stroke-width="5" /><text x="185.0" y="2464"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Joven</text>
+            <path d="M168.0 2501 H180.0" fill="none" stroke="#506b79" stroke-width="5" /><text x="185.0" y="2513"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Mylene &amp;
+                Maximo</text>
+            <rect x="162" y="2574" width="936.0" height="48" rx="12" fill="#e8ecdf" /><text x="630.0" y="2608"
+                font-family="Arial" font-size="31" fill="#506b79" font-weight="700" text-anchor="middle">THIRD
+                GENERATION</text>
+            <path d="M168 2622 V2884" fill="none" stroke="#506b79" stroke-width="5" stroke-dasharray="12 9" />
+            <path d="M168.0 2640 H180.0" fill="none" stroke="#506b79" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="2652" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Shintaine Paris</text>
+            <path d="M168.0 2689 H180.0" fill="none" stroke="#506b79" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="2701" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Tristan</text>
+            <path d="M168.0 2738 H180.0" fill="none" stroke="#506b79" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="2750" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Maxian</text>
+            <path d="M168.0 2787 H180.0" fill="none" stroke="#506b79" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="2799" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Avril Cassidy</text>
+            <path d="M168.0 2836 H180.0" fill="none" stroke="#506b79" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="2848" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Keandre</text>
+            <path d="M168.0 2885 H180.0" fill="none" stroke="#506b79" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="185.0" y="2897" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Kean Dustin</text>
+            <path d="M1560.0 2025 V2070" fill="none" stroke="#59677b" stroke-width="5" />
+            <rect x="1119.0" y="2070" width="882.0" height="100" rx="12" fill="#59677b" /><text x="1560.0" y="2106"
+                font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700" text-anchor="middle">CLAN 08 • FIRST
+                GENERATION</text><text x="1560.0" y="2147" font-family="Arial" font-size="43" fill="white"
+                font-weight="700" text-anchor="middle">Elfie &amp; Rogelio Labaco</text>
+            <rect x="1122.0" y="2190" width="876.0" height="48" rx="12" fill="#e8ecdf" /><text x="1560.0" y="2224"
+                font-family="Arial" font-size="31" fill="#59677b" font-weight="700" text-anchor="middle">SECOND
+                GENERATION</text>
+            <path d="M1128.0 2238 V2402" fill="none" stroke="#59677b" stroke-width="5" />
+            <path d="M1128.0 2256 H1140.0" fill="none" stroke="#59677b" stroke-width="5" /><text x="1145.0" y="2268"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Raymund</text>
+            <path d="M1128.0 2305 H1140.0" fill="none" stroke="#59677b" stroke-width="5" /><text x="1145.0" y="2317"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Mark
+                Alvin</text>
+            <path d="M1128.0 2354 H1140.0" fill="none" stroke="#59677b" stroke-width="5" /><text x="1145.0" y="2366"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Jessa Mae</text>
+            <path d="M1128.0 2403 H1140.0" fill="none" stroke="#59677b" stroke-width="5" /><text x="1145.0" y="2415"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Art Bryan</text>
+            <rect x="1122.0" y="2476" width="876.0" height="48" rx="12" fill="#e8ecdf" /><text x="1560.0" y="2510"
+                font-family="Arial" font-size="31" fill="#59677b" font-weight="700" text-anchor="middle">THIRD
+                GENERATION</text>
+            <path d="M1128.0 2524 V2590" fill="none" stroke="#59677b" stroke-width="5" stroke-dasharray="12 9" />
+            <path d="M1128.0 2542 H1140.0" fill="none" stroke="#59677b" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="1145.0" y="2554" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jasmine</text>
+            <path d="M1128.0 2591 H1140.0" fill="none" stroke="#59677b" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="1145.0" y="2603" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Gabreil</text>
+            <path d="M2490.0 2025 V2070" fill="none" stroke="#79654d" stroke-width="5" />
+            <rect x="2019.0" y="2070" width="942.0" height="100" rx="12" fill="#79654d" /><text x="2490.0" y="2106"
+                font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700" text-anchor="middle">CLAN 09 • FIRST
+                GENERATION</text><text x="2490.0" y="2147" font-family="Arial" font-size="43" fill="white"
+                font-weight="700" text-anchor="middle">Edna &amp; Eddie Luzong</text>
+            <rect x="2022.0" y="2190" width="936.0" height="48" rx="12" fill="#e8ecdf" /><text x="2490.0" y="2224"
+                font-family="Arial" font-size="31" fill="#79654d" font-weight="700" text-anchor="middle">SECOND
+                GENERATION</text>
+            <path d="M2028.0 2238 V2451" fill="none" stroke="#79654d" stroke-width="5" />
+            <path d="M2028.0 2256 H2040.0" fill="none" stroke="#79654d" stroke-width="5" /><text x="2045.0" y="2268"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Devine Grace
+                &amp; Anthony</text>
+            <path d="M2028.0 2305 H2040.0" fill="none" stroke="#79654d" stroke-width="5" /><text x="2045.0" y="2317"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Mark Edward
+                &amp; Wanabel</text>
+            <path d="M2028.0 2354 H2040.0" fill="none" stroke="#79654d" stroke-width="5" /><text x="2045.0" y="2366"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Michael</text>
+            <path d="M2028.0 2403 H2040.0" fill="none" stroke="#79654d" stroke-width="5" /><text x="2045.0" y="2415"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Cherry
+                Ann</text>
+            <path d="M2028.0 2452 H2040.0" fill="none" stroke="#79654d" stroke-width="5" /><text x="2045.0" y="2464"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Jhon Paulo</text>
+            <rect x="2022.0" y="2525" width="936.0" height="48" rx="12" fill="#e8ecdf" /><text x="2490.0" y="2559"
+                font-family="Arial" font-size="31" fill="#79654d" font-weight="700" text-anchor="middle">THIRD
+                GENERATION</text>
+            <path d="M2028.0 2573 V2688" fill="none" stroke="#79654d" stroke-width="5" stroke-dasharray="12 9" />
+            <path d="M2028.0 2591 H2040.0" fill="none" stroke="#79654d" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="2045.0" y="2603" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Althea</text>
+            <path d="M2028.0 2640 H2040.0" fill="none" stroke="#79654d" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="2045.0" y="2652" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Ace</text>
+            <path d="M2028.0 2689 H2040.0" fill="none" stroke="#79654d" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="2045.0" y="2701" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Mark Angelo</text>
+            <path d="M3450.0 2025 V2070" fill="none" stroke="#795d4d" stroke-width="5" />
+            <rect x="2979.0" y="2070" width="942.0" height="100" rx="12" fill="#795d4d" /><text x="3450.0" y="2106"
+                font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700" text-anchor="middle">CLAN 10 • FIRST
+                GENERATION</text><text x="3450.0" y="2147" font-family="Arial" font-size="43" fill="white"
+                font-weight="700" text-anchor="middle">Anelyn &amp; Roy Dorio</text>
+            <rect x="2982.0" y="2190" width="936.0" height="48" rx="12" fill="#e8ecdf" /><text x="3450.0" y="2224"
+                font-family="Arial" font-size="31" fill="#795d4d" font-weight="700" text-anchor="middle">SECOND
+                GENERATION</text>
+            <path d="M2988.0 2238 V2402" fill="none" stroke="#795d4d" stroke-width="5" />
+            <path d="M2988.0 2256 H3000.0" fill="none" stroke="#795d4d" stroke-width="5" /><text x="3005.0" y="2268"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Lizamarie &amp;
+                Manuel</text>
+            <path d="M2988.0 2305 H3000.0" fill="none" stroke="#795d4d" stroke-width="5" /><text x="3005.0" y="2317"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Michael Angelo
+                &amp; Mei Rose</text>
+            <path d="M2988.0 2354 H3000.0" fill="none" stroke="#795d4d" stroke-width="5" /><text x="3005.0" y="2366"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Rubyann &amp;
+                Adrian</text>
+            <path d="M2988.0 2403 H3000.0" fill="none" stroke="#795d4d" stroke-width="5" /><text x="3005.0" y="2415"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Sophia
+                Izabelle</text>
+            <rect x="2982.0" y="2476" width="936.0" height="48" rx="12" fill="#e8ecdf" /><text x="3450.0" y="2510"
+                font-family="Arial" font-size="31" fill="#795d4d" font-weight="700" text-anchor="middle">THIRD
+                GENERATION</text>
+            <path d="M2988.0 2524 V2786" fill="none" stroke="#795d4d" stroke-width="5" stroke-dasharray="12 9" />
+            <path d="M2988.0 2542 H3000.0" fill="none" stroke="#795d4d" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3005.0" y="2554" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Ezekiel</text>
+            <path d="M2988.0 2591 H3000.0" fill="none" stroke="#795d4d" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3005.0" y="2603" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Ezequiah Janine</text>
+            <path d="M2988.0 2640 H3000.0" fill="none" stroke="#795d4d" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3005.0" y="2652" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Ezeiah Genemary</text>
+            <path d="M2988.0 2689 H3000.0" fill="none" stroke="#795d4d" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3005.0" y="2701" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Red Adrienne</text>
+            <path d="M2988.0 2738 H3000.0" fill="none" stroke="#795d4d" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3005.0" y="2750" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Athena Coleen</text>
+            <path d="M2988.0 2787 H3000.0" fill="none" stroke="#795d4d" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3005.0" y="2799" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Artemis Rei</text>
+            <path d="M4410.0 2025 V2070" fill="none" stroke="#705a70" stroke-width="5" />
+            <rect x="3939.0" y="2070" width="942.0" height="100" rx="12" fill="#705a70" /><text x="4410.0" y="2106"
+                font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700" text-anchor="middle">CLAN 11 • FIRST
+                GENERATION</text><text x="4410.0" y="2147" font-family="Arial" font-size="43" fill="white"
+                font-weight="700" text-anchor="middle">Noel Aquino</text>
+            <rect x="3942.0" y="2190" width="936.0" height="48" rx="12" fill="#e8ecdf" /><text x="4410.0" y="2224"
+                font-family="Arial" font-size="31" fill="#705a70" font-weight="700" text-anchor="middle">SECOND
+                GENERATION</text>
+            <path d="M3948.0 2238 V2402" fill="none" stroke="#705a70" stroke-width="5" />
+            <path d="M3948.0 2256 H3960.0" fill="none" stroke="#705a70" stroke-width="5" /><text x="3965.0" y="2268"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Noryjoy &amp;
+                Jeisu</text>
+            <path d="M3948.0 2305 H3960.0" fill="none" stroke="#705a70" stroke-width="5" /><text x="3965.0" y="2317"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Raymund &amp;
+                Melejun</text>
+            <path d="M3948.0 2354 H3960.0" fill="none" stroke="#705a70" stroke-width="5" /><text x="3965.0" y="2366"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Richard &amp;
+                Jeany</text>
+            <path d="M3948.0 2403 H3960.0" fill="none" stroke="#705a70" stroke-width="5" /><text x="3965.0" y="2415"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Victoria Jean
+                &amp; Gary</text>
+            <rect x="3942.0" y="2476" width="936.0" height="48" rx="12" fill="#e8ecdf" /><text x="4410.0" y="2510"
+                font-family="Arial" font-size="31" fill="#705a70" font-weight="700" text-anchor="middle">THIRD
+                GENERATION</text>
+            <path d="M3948.0 2524 V2786" fill="none" stroke="#705a70" stroke-width="5" stroke-dasharray="12 9" />
+            <path d="M3948.0 2542 H3960.0" fill="none" stroke="#705a70" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3965.0" y="2554" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Gelo</text>
+            <path d="M3948.0 2591 H3960.0" fill="none" stroke="#705a70" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3965.0" y="2603" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Justine</text>
+            <path d="M3948.0 2640 H3960.0" fill="none" stroke="#705a70" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3965.0" y="2652" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Kristof</text>
+            <path d="M3948.0 2689 H3960.0" fill="none" stroke="#705a70" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3965.0" y="2701" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Israel</text>
+            <path d="M3948.0 2738 H3960.0" fill="none" stroke="#705a70" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3965.0" y="2750" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jhonrich</text>
+            <path d="M3948.0 2787 H3960.0" fill="none" stroke="#705a70" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="3965.0" y="2799" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Lawrence</text>
+            <path d="M5370.0 2025 V2070" fill="none" stroke="#52664a" stroke-width="5" />
+            <rect x="4899.0" y="2070" width="942.0" height="100" rx="12" fill="#52664a" /><text x="5370.0" y="2106"
+                font-family="Arial" font-size="27" fill="#f4e8ce" font-weight="700" text-anchor="middle">CLAN 12 • FIRST
+                GENERATION</text><text x="5370.0" y="2147" font-family="Arial" font-size="43" fill="white"
+                font-weight="700" text-anchor="middle">Nida &amp; Juanito Torrecampo</text>
+            <rect x="4902.0" y="2190" width="936.0" height="48" rx="12" fill="#e8ecdf" /><text x="5370.0" y="2224"
+                font-family="Arial" font-size="31" fill="#52664a" font-weight="700" text-anchor="middle">SECOND
+                GENERATION</text>
+            <path d="M4908.0 2238 V2402" fill="none" stroke="#52664a" stroke-width="5" />
+            <path d="M4908.0 2256 H4920.0" fill="none" stroke="#52664a" stroke-width="5" /><text x="4925.0" y="2268"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Jennie</text>
+            <path d="M4908.0 2305 H4920.0" fill="none" stroke="#52664a" stroke-width="5" /><text x="4925.0" y="2317"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Jhon Paul &amp;
+                Edilyn</text>
+            <path d="M4908.0 2354 H4920.0" fill="none" stroke="#52664a" stroke-width="5" /><text x="4925.0" y="2366"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Judy Ann &amp;
+                René</text>
+            <path d="M4908.0 2403 H4920.0" fill="none" stroke="#52664a" stroke-width="5" /><text x="4925.0" y="2415"
+                font-family="Arial" font-size="43" fill="#253b31" font-weight="400" text-anchor="start">Joan Gail</text>
+            <rect x="4902.0" y="2476" width="936.0" height="48" rx="12" fill="#e8ecdf" /><text x="5370.0" y="2510"
+                font-family="Arial" font-size="31" fill="#52664a" font-weight="700" text-anchor="middle">THIRD
+                GENERATION</text>
+            <path d="M4908.0 2524 V2688" fill="none" stroke="#52664a" stroke-width="5" stroke-dasharray="12 9" />
+            <path d="M4908.0 2542 H4920.0" fill="none" stroke="#52664a" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="4925.0" y="2554" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Niethan James</text>
+            <path d="M4908.0 2591 H4920.0" fill="none" stroke="#52664a" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="4925.0" y="2603" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Paulyn Jill</text>
+            <path d="M4908.0 2640 H4920.0" fill="none" stroke="#52664a" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="4925.0" y="2652" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jhon Pierce</text>
+            <path d="M4908.0 2689 H4920.0" fill="none" stroke="#52664a" stroke-width="5" stroke-dasharray="12 9" /><text
+                x="4925.0" y="2701" font-family="Arial" font-size="43" fill="#253b31" font-weight="400"
+                text-anchor="start">Jaliyah Noreen</text><text x="3000" y="3420" font-family="Arial" font-size="32"
+                fill="#253b31" font-weight="400" text-anchor="middle">Solid branches: clan membership • Dashed branches:
+                third generation grouped by clan; individual parents not confirmed.</text>
+        </svg></div>
+</main>
+<script>let z = 1; const p = document.getElementById('poster'); function zoom(d) { z = Math.max(.5, Math.min(6, z + d)); p.style.width = z * 100 + '%'; document.getElementById('level').textContent = Math.round(z * 100) + '%' } function fit() { z = 1; zoom(0) } function saveSVG() { const svg = p.querySelector('svg').cloneNode(true); svg.setAttribute('width', '120in'); svg.setAttribute('height', '72in'); const u = URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(svg)], { type: 'image/svg+xml' })); const a = document.createElement('a'); a.href = u; a.download = 'paterno-presilda-tarpaulin.svg'; a.click(); setTimeout(() => URL.revokeObjectURL(u), 1000) }</script>
+
+</html>
